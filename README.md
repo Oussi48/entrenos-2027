@@ -7,3 +7,5 @@ Registro y plan de entrenamientos para el iPhone: semanas desde el 21 de diciemb
 - Desde Progreso → Copia de seguridad puedes guardar una copia en Archivos o iCloud Drive y restaurarla.
 
 Archivos: `index.html` (la app), `manifest.webmanifest` e iconos (para instalarla), `sw.js` (para que abra sin conexión).
+
+Abrir en Safari: https://oussi48.github.io/entrenos-2027/
