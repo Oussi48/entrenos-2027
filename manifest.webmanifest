@@ -1,7 +1,7 @@
 {
   "name": "Entrenos 2027",
   "short_name": "Entrenos",
-  "description": "Registro de entrenamientos 2027: series, pesos, repeticiones y carreras por semana.",
+  "description": "Entrenamiento y dinero en una app: series, carreras, ahorro, gastos y deudas.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",

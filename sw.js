@@ -1,6 +1,6 @@
 // Guarda la app en el iPhone para que abra sin conexión.
 // Sirve lo guardado al momento y descarga la versión nueva en segundo plano.
-const VERSION = 'entrenos-v3';
+const VERSION = 'entrenos-v4';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png',
   './barlow-condensed-latin-700-normal.woff2', './inter-latin-400-normal.woff2', './inter-latin-600-normal.woff2'];
 
