@@ -1,6 +1,6 @@
 # Entrenos 2027
 
-Registro y plan de entrenamientos para el iPhone: semanas desde el 21 de diciembre de 2026 hasta final de 2027, tres días de gimnasio y dos de carrera.
+Registro y plan de entrenamientos para el iPhone: semanas desde el 21 de diciembre de 2026 hasta final de 2027, cinco días de gimnasio (uno de piernas) y carreras opcionales.
 
 - Dos apartados: **Entreno** (plan con progresión, series, carreras, gráficas) y **Dinero** (lo que ganas, ahorras y gastas cada mes, gastos fijos mensuales, deudas con otras personas y metas de ahorro).
 - Se instala desde Safari: Compartir → Añadir a pantalla de inicio.
